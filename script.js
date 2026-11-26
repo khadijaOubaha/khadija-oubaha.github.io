@@ -4,7 +4,7 @@
    ============================================================ */
 const CONFIG = {
   linkedin: "https://www.linkedin.com/in/khadijaoubaha/",
-  github: "https://github.com/khadija-oubaha",
+  github: "https://github.com/khadijaOubaha",
   repos: {        // liens "Voir le code" de chaque projet
     laboManager: "",
     skoolution: "",
