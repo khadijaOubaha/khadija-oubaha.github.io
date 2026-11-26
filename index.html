@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khadija Oubaha | Développeuse Full Stack</title>
+  <meta name="description" content="Portfolio de Khadija Oubaha, développeuse Full Stack, étudiante en Master 2 Software Engineering à Agadir. À la recherche d'un stage PFE.">
+  <meta name="theme-color" content="#0F2433">
+  <meta property="og:title" content="Khadija Oubaha | Développeuse Full Stack">
+  <meta property="og:description" content="Applications web robustes, du schéma de base de données à l'interface. Disponible pour un stage PFE à Agadir.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">Khadija Oubaha</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="nav" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#projets">Projets</a>
+        <a href="#formation">Formation</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Accueil -->
+    <section class="hero container" id="top">
+      <div class="hero__text">
+        <p class="status"><span class="status__dot" aria-hidden="true"></span>Disponible pour un stage PFE à Agadir</p>
+        <h1 class="hero__name">Khadija<br>Oubaha</h1>
+        <p class="lead">Développeuse Full Stack, étudiante en Master 2 Software Engineering. Je conçois des applications web et mobiles robustes, du schéma de base de données jusqu'à l'interface.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="assets/CV-Khadija-Oubaha.pdf" download data-cv>Télécharger le CV</a>
+        </div>
+      </div>
+
+      <aside class="inbox" aria-label="Résumé de mon profil">
+        <div class="inbox__head">
+          <svg class="inbox__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg>
+          <span>Notifications</span>
+          <span class="inbox__count">3</span>
+        </div>
+        <ul class="inbox__list">
+          <li class="toast" style="--i:0">
+            <div>
+              <strong>Stage PFE</strong>
+              <p>Je cherche une équipe technique exigeante pour contribuer à des projets ambitieux.</p>
+            </div>
+            <time>à l'instant</time>
+          </li>
+          <li class="toast" style="--i:1">
+            <div>
+              <strong>Master 2 en cours</strong>
+              <p>Software Engineering, Faculté des Sciences Ibn Zohr, Agadir.</p>
+            </div>
+            <time>2025 – 2027</time>
+          </li>
+          <li class="toast" style="--i:2">
+            <div>
+              <strong>Stack du moment</strong>
+              <p>Laravel, PostgreSQL, MySQL, Jest.</p>
+            </div>
+            <time>en ce moment</time>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- À propos -->
+    <section class="section container" id="apropos">
+      <h2>À propos</h2>
+      <div class="about">
+        <div class="about__text">
+          <figure class="portrait">
+            <img src="assets/photo.jpeg" alt="Portrait de Khadija Oubaha" width="320" height="320">
+          </figure>
+          <p>Je suis développeuse Full Stack, rigoureuse et curieuse. J'aime prendre une fonctionnalité de bout en bout : modéliser les données, écrire le backend, construire l'interface, puis vérifier que tout fonctionne avec des tests automatisés.</p>
+          <p>Récemment, j'ai conçu LaboManager, un système de gestion pour laboratoire d'analyses médicales, et effectué un stage à distance chez Skoolution, où j'ai développé le service de notifications. Mon Master me pousse aussi vers le DevOps et l'intelligence artificielle appliquée.</p>
+          <p>Je cherche un stage PFE dans une équipe technique exigeante, où je peux apprendre vite et livrer des projets qui comptent.</p>
+        </div>
+
+        <div class="about__tools">
+          <h3>Boîte à outils</h3>
+          <dl class="toolbox">
+            <div class="toolbox__row">
+              <dt>Frontend</dt>
+              <dd><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">Tailwind CSS</span></dd>
+            </div>
+            <div class="toolbox__row">
+              <dt>Backend</dt>
+              <dd><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">CodeIgniter</span><span class="tag">Python</span><span class="tag">Node-RED</span></dd>
+            </div>
+            <div class="toolbox__row">
+              <dt>Données</dt>
+              <dd><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Oracle</span><span class="tag">MongoDB</span></dd>
+            </div>
+            <div class="toolbox__row">
+              <dt>Qualité et outils</dt>
+              <dd><span class="tag">Jest</span><span class="tag">React Testing Library</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span></dd>
+            </div>
+            <div class="toolbox__row">
+              <dt>Langages</dt>
+              <dd><span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">Shell</span></dd>
+            </div>
+            <div class="toolbox__row">
+              <dt>Modélisation</dt>
+              <dd><span class="tag">Merise</span><span class="tag">UML</span></dd>
+            </div>
+          </dl>
+
+          <h3>Langues</h3>
+          <ul class="languages">
+            <li><strong>Tamazight</strong> <span lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</span>, langue maternelle</li>
+            <li><strong>Arabe</strong>, langue maternelle</li>
+            <li><strong>Français</strong>, intermédiaire</li>
+            <li><strong>Anglais</strong>, intermédiaire</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section class="section container" id="parcours">
+      <h2>Parcours</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <p class="timeline__date">Juillet 2026</p>
+          <div class="timeline__body">
+            <h3>Développeuse Full Stack, stage à distance</h3>
+            <p class="timeline__place">Skoolution, Agadir</p>
+            <ul>
+              <li>Développement du service de notifications : envoi d'emails, lecture, suppression et groupes de notifications.</li>
+              <li>Conception de l'interface (cloche, centre de notifications, historique administrateur) avec tests automatisés et données simulées.</li>
+              <li>Intégration via Git/GitHub avec résolution de conflits, Pull Requests et Docker Compose.</li>
+            </ul>
+            <p class="tags"><span class="tag">Laravel</span><span class="tag">PostgreSQL</span><span class="tag">Jest</span><span class="tag">MSW</span><span class="tag">React Testing Library</span></p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2024</p>
+          <div class="timeline__body">
+            <h3>Développeuse web, stage de fin d'études</h3>
+            <p class="timeline__place">Société des Boissons Gazeuses du Souss, Agadir</p>
+            <ul>
+              <li>Conception et développement d'une application web pour la gestion des stages.</li>
+              <li>Réalisation complète du backend et du frontend.</li>
+            </ul>
+            <p class="tags"><span class="tag">PHP</span><span class="tag">Bootstrap</span><span class="tag">CSS</span></p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2024</p>
+          <div class="timeline__body">
+            <h3>Projet de fin d'études (PFE), DUT</h3>
+            <p class="timeline__place">École Supérieure de Technologie, Essaouira</p>
+            <ul>
+              <li>Application web de gestion des entreprises, avec contrôle d'accès et sécurité basés sur les empreintes digitales.</li>
+              <li>Node-RED utilisé comme environnement de développement visuel pour l'internet des objets.</li>
+            </ul>
+            <p class="tags"><span class="tag">Node-RED</span><span class="tag">IoT</span></p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2023</p>
+          <div class="timeline__body">
+            <h3>Développeuse web, stage d'initiation</h3>
+            <p class="timeline__place">Société des Boissons Gazeuses du Souss, Agadir</p>
+            <ul>
+              <li>Conception et développement d'une application web pour la gestion des commandes.</li>
+              <li>Messagerie intégrée pour faciliter la communication entre les clients et le service clientèle.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projets -->
+    <section class="section container" id="projets">
+      <h2>Projets</h2>
+
+      <!-- <div class="featured">
+        <article class="feature">
+          <h3>LaboManager</h3>
+          <p>Gestion complète d'un laboratoire d'analyses médicales : dossiers patients et visites, suivi des analyses avec seuils d'alerte, facturation avec prise en charge assurance et paiement, accès selon le rôle (secrétaire, technicien, médecin, administrateur).</p>
+          <p class="tags"><span class="tag">Laravel</span><span class="tag">MySQL</span></p>
+          <a class="text-link" data-repo="laboManager" href="#" hidden>Voir le code</a>
+        </article> -->
+
+        <article class="feature">
+          <h3>Skoolution, service de notifications</h3>
+          <p>Service de notifications du projet Skoolution : envoi d'emails, lecture, suppression et groupes de notifications. L'interface (cloche, centre de notifications, historique administrateur) est couverte par des tests automatisés avec des données simulées.</p>
+          <p class="tags"><span class="tag">Laravel</span><span class="tag">PostgreSQL</span><span class="tag">Jest</span><span class="tag">MSW</span><span class="tag">React Testing Library</span></p>
+          <a class="text-link" data-repo="skoolution" href="#" hidden>Voir le code</a>
+        </article>
+      </div>
+
+      <ul class="rows">
+        <li class="row">
+          <div>
+            <h3>MedAssist AI</h3>
+            <p class="tags"><span class="tag">UI</span><span class="tag">IA</span></p>
+          </div>
+          <div>
+            <p>Assistant médical intelligent pour les urgences. J'ai conçu et développé l'interface utilisateur.</p>
+            <a class="text-link" data-repo="medassist" href="#" hidden>Voir le code</a>
+          </div>
+        </li>
+        <li class="row">
+          <div>
+            <h3>AMANASS</h3>
+            <p class="tags"><span class="tag">Application web</span></p>
+          </div>
+          <div>
+            <p>Conception et réalisation d'une application web pour la gestion des assurances.</p>
+            <a class="text-link" data-repo="amanass" href="#" hidden>Voir le code</a>
+          </div>
+        </li>
+        <li class="row">
+          <div>
+            <h3>Contrôle d'accès par empreintes digitales</h3>
+            <p class="tags"><span class="tag">Node-RED</span><span class="tag">IoT</span></p>
+          </div>
+          <div>
+            <p>Projet de fin d'études du DUT : une application web qui gère les entreprises et sécurise les accès grâce aux empreintes digitales.</p>
+            <a class="text-link" data-repo="acces" href="#" hidden>Voir le code</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Formation -->
+    <section class="section container" id="formation">
+      <h2>Formation</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <p class="timeline__date">2025 – 2027</p>
+          <div class="timeline__body">
+            <h3>Master Software Engineering (Ingénierie Logicielle), en cours</h3>
+            <p class="timeline__place">Centre d'Excellence, Faculté des Sciences Ibn Zohr, Agadir</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2024 – 2025</p>
+          <div class="timeline__body">
+            <h3>Licence Ingénierie Logicielle</h3>
+            <p class="timeline__place">Centre d'Excellence, Faculté des Sciences Ibn Zohr, Agadir</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2022 – 2024</p>
+          <div class="timeline__body">
+            <h3>DUT Génie Informatique</h3>
+            <p class="timeline__place">École Supérieure de Technologie, Essaouira</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date">2021 – 2022</p>
+          <div class="timeline__body">
+            <h3>Baccalauréat, Sciences physiques et chimie</h3>
+            <p class="timeline__place">Lycée Ibn Zohr, Belfaa</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CV -->
+    <section class="section container" id="cv">
+      <h2>CV</h2>
+      <div class="cv">
+        <p>Mon profil, mes compétences, mes expériences et ma formation sur une page, prêts à imprimer ou à partager.</p>
+        <a class="btn btn--primary" href="assets/CV-Khadija-Oubaha.pdf" download data-cv>Télécharger le CV en PDF</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <h2>Contact</h2>
+      <p class="contact__intro">Je cherche un stage PFE dans une équipe technique exigeante. Un message suffit pour démarrer la discussion.</p>
+      <p><a class="contact__mail" href="mailto:oubahak28@gmail.com" data-email>oubahak28@gmail.com</a></p>
+      <div class="actions">
+        <button class="btn btn--primary" type="button" data-copy>Copier l'adresse</button>
+        <a class="btn" data-link="linkedin" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+        <a class="btn" data-link="github" href="#" target="_blank" rel="noopener" hidden>GitHub</a>
+      </div>
+      <p class="contact__place">Agadir, Maroc</p>
+      <p class="sr-only" role="status" aria-live="polite" data-copy-status></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Khadija Oubaha</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
